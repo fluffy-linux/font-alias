@@ -42,7 +42,7 @@ XORG_FONT_MACROS_VERSION(1.2)
 
 XORG_FONTROOTDIR
 
-AC_ARG_WITH(top-fontdir, AC_HELP_STRING([--with-top-fontdir=<pathname>],
+AC_ARG_WITH(top-fontdir, AS_HELP_STRING([--with-top-fontdir=<pathname>],
 			      [Obsolete: use --with-fontrootdir instead]),
 	[AC_MSG_ERROR([--with-top-fontdir is obsolete, use --with-fontrootdir instead])])
 
