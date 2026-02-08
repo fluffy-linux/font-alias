@@ -1,5 +1,5 @@
 project('font-alias',
-        version: '1.0.5',
+        version: '1.0.6',
         meson_version: '>= 0.64.0',
         license: 'MIT'
 )
